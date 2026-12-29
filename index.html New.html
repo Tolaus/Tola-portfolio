@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Tola Usmael Mohammed | Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <!-- Top Navigation -->
+        <header class="navbar">
+            <a href="#" class="logo" data-target="home">Tola<span>.Dev</span></a>
+            <nav class="nav-tabs" id="navTabs">
+                <button class="tab-btn active" data-target="home"><i class="fas fa-home"></i><span>Home</span></button>
+                <button class="tab-btn" data-target="about"><i class="fas fa-user"></i><span>About</span></button>
+                <button class="tab-btn" data-target="education"><i class="fas fa-graduation-cap"></i><span>Education</span></button>
+                <button class="tab-btn" data-target="skills"><i class="fas fa-code"></i><span>Skills</span></button>
+                <button class="tab-btn" data-target="contact"><i class="fas fa-envelope"></i><span>Contact</span></button>
+            </nav>
+        </header>
+
+        <!-- Main Viewport (No Scroll) -->
+        <main class="viewport">
+            <!-- 1. HOME TAB -->
+            <section id="home" class="page active">
+                <div class="hero-grid">
+                    <div class="hero-text">
+                        <span class="greeting">Hello, I'm</span>
+                        <h1>Tola Usmael Mohammed</h1>
+                        <h2 class="typing-box">I am a <span id="typing-text"></span></h2>
+                        <p>
+                            2nd-year Computer Science student at Oda Bultum University & Web Developer dedicated to solving community problems through digital solutions.
+                        </p>
+                        <div class="btn-group">
+                            <button class="btn primary-btn" onclick="switchTab('contact')">Contact Me</button>
+                            <button class="btn secondary-btn" onclick="switchTab('education')">My Journey</button>
+                        </div>
+                    </div>
+                    <div class="hero-photo">
+                        <div class="image-frame">
+                            <img src="profile.jpg" alt="Tola Usmael Mohammed">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. ABOUT TAB -->
+            <section id="about" class="page">
+                <h2 class="section-title">About <span>Me</span></h2>
+                <div class="cards-2">
+                    <div class="card">
+                        <i class="fas fa-map-marked-alt card-icon"></i>
+                        <h3>Who I Am</h3>
+                        <p>
+                            Born and raised in <strong>Midega Tola</strong>, I am currently studying Computer Science (2nd Year) at <strong>Oda Bultum University</strong> in Chiro, West Hararghe.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-bullseye card-icon"></i>
+                        <h3>My Vision & Goal</h3>
+                        <p>
+                            My goal is to master my education and build practical digital tools that solve real challenges in my community, <em>Insha'Allah</em>.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. EDUCATION TAB -->
+            <section id="education" class="page">
+                <h2 class="section-title">Educational <span>Journey</span></h2>
+                <div class="edu-grid">
+                    <div class="card edu-card">
+                        <span class="badge">Present — 2nd Year</span>
+                        <h3>Oda Bultum University</h3>
+                        <p class="sub">BSc in Computer Science • Chiro</p>
+                        <p class="desc">Studying OOP, Databases, Digital Logic, and Web Development.</p>
+                    </div>
+                    <div class="card edu-card">
+                        <span class="badge">Grades 9 – 12</span>
+                        <h3>Midega Tola Secondary School</h3>
+                        <p class="sub">High School • Midega Tola</p>
+                        <p class="desc">Completed secondary & preparatory education in natural sciences.</p>
+                    </div>
+                    <div class="card edu-card">
+                        <span class="badge">Grades 1 – 8</span>
+                        <h3>Madarasa Barisaa School</h3>
+                        <p class="sub">Primary School • Midega Tola</p>
+                        <p class="desc">Built strong foundational academic and analytical skills.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. SKILLS TAB -->
+            <section id="skills" class="page">
+                <h2 class="section-title">Technical <span>Skills</span></h2>
+                <div class="skills-grid">
+                    <div class="card skill-card">
+                        <i class="fab fa-html5" style="color: #e34c26;"></i>
+                        <h3>HTML5</h3>
+                        <p>Semantic Structure</p>
+                    </div>
+                    <div class="card skill-card">
+                        <i class="fab fa-css3-alt" style="color: #264de4;"></i>
+                        <h3>CSS3</h3>
+                        <p>Modern UI & Responsive Design</p>
+                    </div>
+                    <div class="card skill-card">
+                        <i class="fab fa-js" style="color: #f0db4f;"></i>
+                        <h3>JavaScript</h3>
+                        <p>Dynamic Web Logic</p>
+                    </div>
+                    <div class="card skill-card">
+                        <i class="fas fa-database" style="color: #38bdf8;"></i>
+                        <h3>Databases & OOP</h3>
+                        <p>SQL & Python</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. CONTACT TAB -->
+            <section id="contact" class="page">
+                <h2 class="section-title">Get In <span>Touch</span></h2>
+                <div class="contact-grid">
+                    <a href="tel:0943433594" class="card contact-card">
+                        <i class="fas fa-phone-alt card-icon"></i>
+                        <h3>Phone</h3>
+                        <p>0943433594</p>
+                    </a>
+                    <a href="mailto:tolausmael12@gmail.com" class="card contact-card">
+                        <i class="fas fa-envelope card-icon"></i>
+                        <h3>Email</h3>
+                        <p>tolausmael12@gmail.com</p>
+                    </a>
+                    <div class="card contact-card">
+                        <i class="fas fa-location-dot card-icon"></i>
+                        <h3>Location</h3>
+                        <p>Chiro, West Hararghe</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Fixed Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 Tola Usmael Mohammed • Digital Solutions for the Community</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
